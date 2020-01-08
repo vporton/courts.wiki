@@ -1,0 +1,1 @@
+Should we make a law that a country that refuses to follow [zero fess](https://no-barrier.org) rule should not receive our donations? Well, however, the main enemy of market economy is the US, which is currently not eligible for this kind of donations.
