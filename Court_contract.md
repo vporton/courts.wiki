@@ -12,7 +12,7 @@ There are the following objects:
 
 A limit courts is a "special" court that is based on another (regular or limit) court but limits the amount of token transfers to other courts to certain values. As a limit court may be based on another limit court, there may be chains of several limit courts ultimately ending with a regular court. In such a chain the strictest limits apply.
 
-Every token ID is a function _f(c, i)_ where _c_ is a token ID and _i_ is an intercourt token ID. This function is calculated by the formula `uint256(keccak256(abi.encodePacked(_court, _intercourtToken)))`.
+Every token ID is a function _f(c, i)_ where _c_ is a token ID and _i_ is an intercourt token ID. This function is calculated by the formula `(c << 128) + i`.
 
 Intercourt tokens is essentially a set of "the same" tokens but for different courts. Because for different courts the tokens are always different, an ERC-1155 token transfer can be made only for a token for a fixed court. To transfer from a token of one court to a token of another court, it is necessary to call our custom API function, providing an array of one or more courts through which the transfer is performed. This essentially performs a (free) 1 to 1 conversion from one token to another token (with the same intercourt token).
 
