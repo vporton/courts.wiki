@@ -3,10 +3,10 @@ This is an ERC-1155 contract (with some API extensions).
 The standard ERC-1155 operations do in the usual way (that is simple money transfers without any fees or restrictions, except not allowing to transfer more tokens that the sender has).
 
 There are the following objects:
-* courts (each has a 256 bit ID)
+* courts (each has a 128 bit ID)
   - regular courts
   - limit courts
-* tokens (each has a 256 bit ID)
+* tokens (each has a 128 bit ID)
 * intercourt tokens (each has a random-looking but deterministic 256 bit ID)
 * wallets (regular or contract), each has a random address
 
