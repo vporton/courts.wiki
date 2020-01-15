@@ -14,3 +14,9 @@ Some other persons and projects to be rewarded (values were initially proposed b
 * D Language Foundation / Walter Bright - 0.5 LINUS
 * Python Software Foundation / Guido van Rossum - 0.25 LINUS
 * Git / Linux Torvalds - 0.45 LINUS
+
+We need (at least) three kinds of tokens:
+
+* for ideas
+* for implementations
+* proprtional to the number of users/usages (only for open source products)
