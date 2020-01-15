@@ -19,4 +19,4 @@ We need (at least) three kinds of tokens:
 
 * for ideas
 * for implementations
-* proprtional to the number of users/usages (only for open source products)
+* proportional to the number of users/usages (only for open source products)
