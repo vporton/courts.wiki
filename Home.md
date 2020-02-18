@@ -28,6 +28,7 @@ Some particular projects:
 * Disaster recovery funds
 * [Reward for donations](Donations_reward)
 * [Victims](Victims)
+* Rewarding actions protecting the environment (such as against climate change)
 
 Work already done and to be done:
 
