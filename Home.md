@@ -32,10 +32,8 @@ Some particular projects:
 
 Work already done and to be done:
 
-* The main Ethereum smart contract (ERC-1155) was already created. It needs some improvements: better variable names, more documentation comments, and testing.
-* We need an Ethereum smart contract (that would call the above mentioned contract) for voting. It can be done using Aragon.
-* We need dApp around that voting contract to allow to use it easily.
-* Finally we need to advertise the project.
+* The software (except of intercourt transfers) is already created, but needs more testing. (More features to be added.)
+* Finally we need to announce and advertise the project and hire judges.
 
 # TODO #
 
