@@ -50,3 +50,4 @@ See `FIXME` and `TODO` comments in [the contract source](https://github.com/vpor
 * [Attack vectors](Attack_vectors)
 * [Failed ideas](Failed_ideas)
 * [Misc](Miscelaneous)
+* [Courts-based UBI](https://github.com/vporton/ubi)
