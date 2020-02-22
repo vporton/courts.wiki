@@ -4,7 +4,7 @@ The purpose of the project is to reduce world monetary injustice in its various 
 
 Users of crypto choose currencies of which of courts they use, so courts making bad decisions would be demoted and making good decisions would become influential.
 
-[Read more about the idea and some of its applications.](https://crypto4ngo.org/blog/2019/10/a-really-brilliant-idea-make-a-system-of-democratic-crypto-courts/)
+[Read more about the idea and some of its applications.](Idea)
 
 It is expected that successful courts follow some principles ("laws"). Which laws the courts should follow? Victor Porton thinks we should not try to limit the choice of laws for different courts (because we can't anyway and it's better not to resist irresistible), but to from the beginning of the project create several different courts that judge based on different laws:
 
