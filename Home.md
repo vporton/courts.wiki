@@ -37,9 +37,7 @@ Work already done and to be done:
 
 # TODO #
 
-We should update this specification.
-
-See `FIXME` and `TODO` comments in [the contract source](https://github.com/vporton/courts/blob/7b629fc218e35dbaf0837b01eb06451143213113/contracts/RewardCourts.sol).
+See `FIXME` and `TODO` comments in the source.
 
 # References #
 
