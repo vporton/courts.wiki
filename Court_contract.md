@@ -4,13 +4,9 @@ The standard ERC-1155 operations do in the usual way (that is simple money trans
 
 There are the following objects:
 * courts (each has a 128 bit ID)
-  - regular courts
-  - limit courts
 * tokens (each has a 128 bit ID)
 * intercourt tokens (each has a random-looking but deterministic 256 bit ID)
 * wallets (regular or contract), each has a random address
-
-A limit courts is a "special" court that is based on another (regular or limit) court but limits the amount of token transfers to other courts to certain values. As a limit court may be based on another limit court, there may be chains of several limit courts ultimately ending with a regular court. In such a chain the strictest limits apply.
 
 Every token ID is a function _f(c, i)_ where _c_ is a token ID and _i_ is an intercourt token ID. This function is calculated by the formula `(c << 128) + i`.
 
