@@ -44,6 +44,7 @@ See `FIXME` and `TODO` comments in the source.
 * [Discussion of the project at Aragon](https://forum.aragon.org/t/funding-proposal-reward-courts/1438)
 * [How to start a new court](How_to_start_a_court)
 * [A protocol for reward case proposals](Protocol)
+* [Particular reward case proposals](https://github.com/vporton/reward-proposed/wiki)
 * [Courts contract specification](Court_contract)
 * [Intercourt trust](Trust)
 * [Exchanges](Exchanges)
