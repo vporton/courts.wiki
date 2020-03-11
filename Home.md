@@ -29,6 +29,7 @@ Some particular projects:
 * [Reward for donations](Donations_reward)
 * [Victims](Victims)
 * Rewarding actions protecting the environment (such as against climate change)
+* Compensation to persons who accidentally burned their money.
 
 Work already done and to be done:
 
