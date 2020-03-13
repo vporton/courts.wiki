@@ -2,7 +2,7 @@
 
 Reward Courts is an Ethereum blockchain ("crypto") project allowing anybody to create a "court" that could reward anybody other (or himself) with an arbitrary amount of crypto.
 
-The purpose of the project is to reduce world monetary injustice in its various kinds: The courts a intended to give money to someone who has less money than he should.
+The purpose of the project is to reduce world monetary injustice in its various kinds: The courts are intended to give money to someone who has less money than he should.
 
 Users of crypto choose currencies of which of courts they use, so courts making bad decisions would be demoted and making good decisions would become influential.
 
