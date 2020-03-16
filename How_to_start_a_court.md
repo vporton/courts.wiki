@@ -15,3 +15,5 @@ Create a new intercourt token for your organization or use an intercourt token f
 After this, you are ready to vote. Just fill the form of minting money and press _Mint!_ button to mint your token to anyone of your choice. After you press this button, a new voted for issue appears. It remains to vote.
 
 You can also hold other tokens or ETH in the _Vault_ app. You can use it to pay for something or to somebody in addition to minting your own money.
+
+Note that the free tokens you send to a rewardee are in the new ERC-1155 format. Electronic wallets do not yet support this format, but it is going to change after a few months. Don't forget to tell the reardee what he was rewarded for, that the wallets don't yet support displaying/sending tokens in this format. (The token is on the rewardee Ethereum account after you send it, but it is hard to withdraw the token until new versions of Ethereum wallet will appear.) Also, advise the rewardee not to spend his tokens immediately, because their price may grow very much during time. You could advise the rewardee first try to spend just 1/1000 of the tokens he received, not to sell it too cheaply.
